@@ -1,3 +1,6 @@
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+# Homework 8: dataset (~100 MB), se descarga con el comando del enunciado
+homework_8/data/
+homework_8/data.zip
