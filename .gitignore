@@ -4,3 +4,5 @@ __pycache__/
 # Homework 8: dataset (~100 MB), se descarga con el comando del enunciado
 homework_8/data/
 homework_8/data.zip
+homework_9/*.onnx
+homework_9/*.onnx.data
